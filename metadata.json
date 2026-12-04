@@ -1,0 +1,6 @@
+{
+  "name": "Treasure Hunt: Wild Kingdoms",
+  "description": "A 3D third-person jungle treasure hunting adventure against an intelligent AI rival.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
